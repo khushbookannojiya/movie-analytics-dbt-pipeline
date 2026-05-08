@@ -1,0 +1,14 @@
+name: 'movie_analytics_dbt_pipeline'
+version: '1.0'
+config-version: 2
+
+profile: 'movie_analytics_dbt_pipeline'
+
+model-paths: ["models"]
+
+models:
+  movie_analytics_dbt_pipeline:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_movies
+    description: "Staging table for movies"
+
+  - name: stg_ratings
+    description: "Staging table for ratings"
+
+  - name: stg_tags
+    description: "Staging table for tags"
+
+  - name: stg_links
+    description: "Staging table for links"

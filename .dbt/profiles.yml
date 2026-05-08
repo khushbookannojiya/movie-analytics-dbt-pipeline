@@ -1,0 +1,13 @@
+movie_analytics_dbt_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: sqlserver
+      driver: "ODBC Driver 17 for SQL Server"
+      server: ASHISH\SQLEXPRESS
+      database: movie_analytics_db
+      schema: staging
+      windows_login: true
+      encrypt: false
+      trust_cert: true
+      threads: 1

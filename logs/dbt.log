@@ -1,0 +1,1117 @@
+[0m12:19:17.532834 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A253C28800>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A253847830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A253D99BE0>]}
+
+
+============================== 12:19:17.532834 | 964da392-6a01-4170-9823-ca09057f50c7 ==============================
+[0m12:19:17.532834 [info ] [MainThread]: Running with dbt=1.11.9
+[0m12:19:17.532834 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug --profiles-dir .dbt', 'use_experimental_parser': 'False', 'log_path': 'C:\\Projects\\movie-analytics-dbt-pipeline\\logs'}
+[0m12:19:17.546165 [info ] [MainThread]: dbt version: 1.11.9
+[0m12:19:17.546165 [info ] [MainThread]: python version: 3.12.9
+[0m12:19:17.546165 [info ] [MainThread]: python path: C:\Users\ashis\AppData\Local\Programs\Python\Python312\python.exe
+[0m12:19:17.546165 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m12:19:17.783835 [info ] [MainThread]: Using profiles dir at .dbt
+[0m12:19:17.783835 [info ] [MainThread]: Using profiles.yml file at .dbt\profiles.yml
+[0m12:19:17.783835 [info ] [MainThread]: Using dbt_project.yml file at C:\Projects\movie-analytics-dbt-pipeline\dbt_project.yml
+[0m12:19:17.783835 [info ] [MainThread]: adapter type: sqlserver
+[0m12:19:17.783835 [info ] [MainThread]: adapter version: 1.9.0
+[0m12:19:17.867251 [info ] [MainThread]: Configuration:
+[0m12:19:17.867251 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:19:17.867251 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:19:17.867251 [info ] [MainThread]: Required dependencies:
+[0m12:19:17.867251 [debug] [MainThread]: Executing "git --help"
+[0m12:19:17.910682 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:19:17.910682 [debug] [MainThread]: STDERR: "b''"
+[0m12:19:17.910682 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:19:17.910682 [info ] [MainThread]: Connection:
+[0m12:19:17.910682 [info ] [MainThread]:   server: ASHISH\SQLEXPRESS
+[0m12:19:17.910682 [info ] [MainThread]:   database: movie_analytics_db
+[0m12:19:17.910682 [info ] [MainThread]:   schema: staging
+[0m12:19:17.910682 [info ] [MainThread]:   UID: None
+[0m12:19:17.910682 [info ] [MainThread]:   client_id: None
+[0m12:19:17.910682 [info ] [MainThread]:   authentication: Windows Login
+[0m12:19:17.910682 [info ] [MainThread]:   encrypt: False
+[0m12:19:17.910682 [info ] [MainThread]:   trust_cert: True
+[0m12:19:17.910682 [info ] [MainThread]:   retries: 3
+[0m12:19:17.910682 [info ] [MainThread]:   login_timeout: 0
+[0m12:19:17.910682 [info ] [MainThread]:   query_timeout: 0
+[0m12:19:17.910682 [info ] [MainThread]:   trace_flag: False
+[0m12:19:17.910682 [info ] [MainThread]:   port: 1433
+[0m12:19:17.910682 [info ] [MainThread]: Registered adapter: sqlserver=1.9.0
+[0m12:19:18.095399 [debug] [MainThread]: Acquiring new sqlserver connection 'debug'
+[0m12:19:18.095399 [debug] [MainThread]: Using sqlserver connection "debug"
+[0m12:19:18.095399 [debug] [MainThread]: On debug: select 1 as id
+[0m12:19:18.095399 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:19:18.095399 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:19:18.152921 [debug] [MainThread]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:19:18.152921 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m12:19:18.165597 [debug] [MainThread]: On debug: Close
+[0m12:19:18.165597 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m12:19:18.165597 [info ] [MainThread]: [32mAll checks passed![0m
+[0m12:19:18.165597 [debug] [MainThread]: Command `dbt debug` succeeded at 12:19:18.165597 after 0.73 seconds
+[0m12:19:18.165597 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:19:18.165597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A25310FFB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A255D5D040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A253F81CA0>]}
+[0m12:19:18.165597 [debug] [MainThread]: Flushing usage events
+[0m12:19:19.903897 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:27:09.258942 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F332697E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F32F28D1C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3329D9460>]}
+
+
+============================== 12:27:09.258942 | 07249900-4980-4591-a0c4-dca38ac2ca31 ==============================
+[0m12:27:09.258942 [info ] [MainThread]: Running with dbt=1.11.9
+[0m12:27:09.258942 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run --profiles-dir .dbt', 'use_experimental_parser': 'False', 'log_path': 'C:\\Projects\\movie-analytics-dbt-pipeline\\logs'}
+[0m12:27:09.492179 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F33498A660>]}
+[0m12:27:09.550103 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F334AC8470>]}
+[0m12:27:09.550103 [info ] [MainThread]: Registered adapter: sqlserver=1.9.0
+[0m12:27:09.717857 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m12:27:09.717857 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m12:27:09.719863 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F33258E510>]}
+[0m12:27:10.571495 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3354D3A40>]}
+[0m12:27:10.611281 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projects\movie-analytics-dbt-pipeline\target\manifest.json
+[0m12:27:10.611281 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projects\movie-analytics-dbt-pipeline\target\semantic_manifest.json
+[0m12:27:10.630201 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3355DAAB0>]}
+[0m12:27:10.630201 [info ] [MainThread]: Found 5 models, 540 macros
+[0m12:27:10.630201 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F33554BE00>]}
+[0m12:27:10.632208 [info ] [MainThread]: 
+[0m12:27:10.632208 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m12:27:10.632208 [info ] [MainThread]: 
+[0m12:27:10.634216 [debug] [MainThread]: Acquiring new sqlserver connection 'master'
+[0m12:27:10.636221 [debug] [ThreadPool]: Acquiring new sqlserver connection 'list_movie_analytics_db'
+[0m12:27:10.639238 [debug] [ThreadPool]: dbt-sqlserver
+[0m12:27:10.639238 [debug] [ThreadPool]: Using sqlserver connection "list_movie_analytics_db"
+[0m12:27:10.639238 [debug] [ThreadPool]: On list_movie_analytics_db: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "connection_name": "list_movie_analytics_db"} */
+USE [movie_analytics_db];
+    select  name as [schema]
+    from sys.schemas with (nolock) 
+    OPTION (LABEL = 'dbt-sqlserver');
+
+  
+[0m12:27:10.639238 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:27:10.639238 [debug] [ThreadPool]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:27:10.718609 [debug] [ThreadPool]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:27:10.728654 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:27:10.734029 [debug] [ThreadPool]: On list_movie_analytics_db: Close
+[0m12:27:10.734029 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_movie_analytics_db, now create_movie_analytics_db_staging)
+[0m12:27:10.734029 [debug] [ThreadPool]: Creating schema "database: "movie_analytics_db"
+schema: "staging"
+"
+[0m12:27:10.741025 [debug] [ThreadPool]: Using sqlserver connection "create_movie_analytics_db_staging"
+[0m12:27:10.741025 [debug] [ThreadPool]: On create_movie_analytics_db_staging: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "connection_name": "create_movie_analytics_db_staging"} */
+USE [movie_analytics_db];
+    IF NOT EXISTS (SELECT * FROM sys.schemas WHERE name = 'staging')
+    BEGIN
+    EXEC('CREATE SCHEMA [staging]')
+    END
+  
+[0m12:27:10.743031 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:27:10.743031 [debug] [ThreadPool]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:27:10.743031 [debug] [ThreadPool]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:27:10.751347 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:27:10.751347 [debug] [ThreadPool]: On create_movie_analytics_db_staging: COMMIT
+[0m12:27:10.751347 [debug] [ThreadPool]: On create_movie_analytics_db_staging: Close
+[0m12:27:10.751347 [debug] [ThreadPool]: Acquiring new sqlserver connection 'list_movie_analytics_db_staging'
+[0m12:27:10.761020 [debug] [ThreadPool]: dbt-sqlserver
+[0m12:27:10.761020 [debug] [ThreadPool]: Using sqlserver connection "list_movie_analytics_db_staging"
+[0m12:27:10.761020 [debug] [ThreadPool]: On list_movie_analytics_db_staging: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "connection_name": "list_movie_analytics_db_staging"} */
+USE [movie_analytics_db];
+    with base as (
+      select
+        DB_NAME() as [database],
+        t.name as [name],
+        SCHEMA_NAME(t.schema_id) as [schema],
+        'table' as table_type
+      from sys.tables as t with (nolock)
+      union all
+      select
+        DB_NAME() as [database],
+        v.name as [name],
+        SCHEMA_NAME(v.schema_id) as [schema],
+        'view' as table_type
+      from sys.views as v with (nolock)
+    )
+    select * from base
+    where [schema] like 'staging'
+    
+    OPTION (LABEL = 'dbt-sqlserver');
+
+  
+[0m12:27:10.761020 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:27:10.761020 [debug] [ThreadPool]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:27:10.761020 [debug] [ThreadPool]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:27:10.850993 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:27:10.850993 [debug] [ThreadPool]: On list_movie_analytics_db_staging: ROLLBACK
+[0m12:27:10.850993 [debug] [ThreadPool]: On list_movie_analytics_db_staging: Close
+[0m12:27:10.850993 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3354982C0>]}
+[0m12:27:10.850993 [debug] [MainThread]: On master: COMMIT
+[0m12:27:10.861852 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:27:10.863872 [info ] [Thread-1 (]: 1 of 4 START sql view model staging.stg_links .................................. [RUN]
+[0m12:27:10.863872 [debug] [Thread-1 (]: Acquiring new sqlserver connection 'model.movie_analytics_dbt_pipeline.stg_links'
+[0m12:27:10.863872 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:27:10.868175 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:27:10.870317 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:27:10.892993 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:27:10.894451 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:27:10.894451 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."stg_links__dbt_tmp" as SELECT
+    movieId AS movie_id,
+    imdbId AS imdb_id,
+    tmdbId AS tmdb_id
+FROM raw.raw_links;
+    ')
+
+
+[0m12:27:10.894451 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m12:27:10.894451 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:27:10.894451 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:27:10.894451 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:10.904476 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:27:10.904476 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_links__dbt_tmp', 'stg_links'
+[0m12:27:11.681134 [debug] [Thread-1 (]: SQL status: OK in 1.000 seconds
+[0m12:27:11.693107 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: COMMIT
+[0m12:27:11.696586 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."stg_links__dbt_backup"
+[0m12:27:11.700066 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:27:11.700066 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:27:11.700066 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'stg_links__dbt_backup'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:27:11.757895 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.757895 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:27:11.757895 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."stg_links__dbt_backup";');
+
+[0m12:27:11.763894 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.765907 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: ROLLBACK
+[0m12:27:11.765907 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: Close
+[0m12:27:11.765907 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3322D6F30>]}
+[0m12:27:11.767914 [info ] [Thread-1 (]: 1 of 4 OK created sql view model staging.stg_links ............................. [[32mOK[0m in 0.90s]
+[0m12:27:11.767914 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:27:11.767914 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:27:11.767914 [info ] [Thread-1 (]: 2 of 4 START sql view model staging.stg_movies ................................. [RUN]
+[0m12:27:11.767914 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movie_analytics_dbt_pipeline.stg_links, now model.movie_analytics_dbt_pipeline.stg_movies)
+[0m12:27:11.767914 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:27:11.767914 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:27:11.771219 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:27:11.773226 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:27:11.775232 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:27:11.775232 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."stg_movies__dbt_tmp" as SELECT
+    movieId AS movie_id,
+    title,
+    genres
+FROM raw.raw_movies;
+    ')
+
+
+[0m12:27:11.775232 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:27:11.775232 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:27:11.775232 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:27:11.779746 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.782915 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:27:11.782915 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_movies__dbt_tmp', 'stg_movies'
+[0m12:27:11.785833 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.785833 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: COMMIT
+[0m12:27:11.785833 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."stg_movies__dbt_backup"
+[0m12:27:11.785833 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:27:11.785833 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:27:11.785833 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'stg_movies__dbt_backup'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:27:11.811580 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.825175 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:27:11.825175 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."stg_movies__dbt_backup";');
+
+[0m12:27:11.827573 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.827573 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: ROLLBACK
+[0m12:27:11.827573 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: Close
+[0m12:27:11.827573 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F33554A9F0>]}
+[0m12:27:11.827573 [info ] [Thread-1 (]: 2 of 4 OK created sql view model staging.stg_movies ............................ [[32mOK[0m in 0.06s]
+[0m12:27:11.827573 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:27:11.827573 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:27:11.827573 [info ] [Thread-1 (]: 3 of 4 START sql view model staging.stg_tags ................................... [RUN]
+[0m12:27:11.827573 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movie_analytics_dbt_pipeline.stg_movies, now model.movie_analytics_dbt_pipeline.stg_tags)
+[0m12:27:11.827573 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:27:11.835067 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:27:11.835067 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:27:11.835067 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:27:11.835067 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:27:11.835067 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."stg_tags__dbt_tmp" as SELECT
+    userId AS user_id,
+    movieId AS movie_id,
+    tag,
+    timestamp
+FROM raw.raw_tags;
+    ')
+
+
+[0m12:27:11.835067 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:27:11.835067 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:27:11.835067 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:27:11.843557 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.843557 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:27:11.843557 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_tags__dbt_tmp', 'stg_tags'
+[0m12:27:11.843557 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.851636 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: COMMIT
+[0m12:27:11.853646 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."stg_tags__dbt_backup"
+[0m12:27:11.855652 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:27:11.855652 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:27:11.855652 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'stg_tags__dbt_backup'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:27:11.891733 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.893739 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:27:11.893739 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."stg_tags__dbt_backup";');
+
+[0m12:27:11.893739 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.893739 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: ROLLBACK
+[0m12:27:11.893739 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: Close
+[0m12:27:11.893739 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F33579B650>]}
+[0m12:27:11.897000 [info ] [Thread-1 (]: 3 of 4 OK created sql view model staging.stg_tags .............................. [[32mOK[0m in 0.07s]
+[0m12:27:11.897000 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:27:11.897000 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:27:11.897000 [info ] [Thread-1 (]: 4 of 4 START sql table model staging.fct_movie_ratings ......................... [RUN]
+[0m12:27:11.897000 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movie_analytics_dbt_pipeline.stg_tags, now model.movie_analytics_dbt_pipeline.fct_movie_ratings)
+[0m12:27:11.897000 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:27:11.897000 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:27:11.897000 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:27:11.907371 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:27:11.907371 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw"
+[0m12:27:11.907371 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:27:11.907371 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:27:11.907371 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'fct_movie_ratings__dbt_tmp__dbt_tmp_vw'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:27:11.907371 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:27:11.907371 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:27:11.907371 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:27:11.955476 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.955476 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:27:11.955476 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw";');
+
+[0m12:27:11.955476 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.955476 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:27:11.967165 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:27:11.967165 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+
+  
+    USE [movie_analytics_db];
+    USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw" as WITH ratings AS (
+    SELECT *
+    FROM "movie_analytics_db"."staging"."stg_ratings"
+),
+
+movies AS (
+    SELECT *
+    FROM "movie_analytics_db"."staging"."stg_movies"
+)
+
+SELECT
+    m.movie_id,
+    m.title,
+    m.genres,
+    COUNT(r.rating) AS total_ratings,
+    AVG(CAST(r.rating AS FLOAT)) AS avg_rating
+FROM movies m
+LEFT JOIN ratings r
+    ON m.movie_id = r.movie_id
+GROUP BY
+    m.movie_id,
+    m.title,
+    m.genres;
+    ')
+
+EXEC('
+            SELECT * INTO "movie_analytics_db"."staging"."fct_movie_ratings__dbt_tmp" FROM "movie_analytics_db"."staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw" 
+    OPTION (LABEL = ''dbt-sqlserver'');
+
+        ')
+
+    
+    EXEC('DROP VIEW IF EXISTS staging.fct_movie_ratings__dbt_tmp__dbt_tmp_vw')
+
+
+
+    
+    use [movie_analytics_db];
+    if EXISTS (
+        SELECT *
+        FROM sys.indexes with (nolock)
+        WHERE name = 'staging_fct_movie_ratings__dbt_tmp_cci'
+        AND object_id=object_id('staging_fct_movie_ratings__dbt_tmp')
+    )
+    DROP index "staging"."fct_movie_ratings__dbt_tmp".staging_fct_movie_ratings__dbt_tmp_cci
+    CREATE CLUSTERED COLUMNSTORE INDEX staging_fct_movie_ratings__dbt_tmp_cci
+    ON "staging"."fct_movie_ratings__dbt_tmp"
+
+   
+
+
+  
+[0m12:27:11.986925 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:27:11.986925 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: ROLLBACK
+[0m12:27:11.986925 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: Close
+[0m12:27:12.000817 [error] [Thread-1 (]: [31mUnhandled error while executing target\run\movie_analytics_dbt_pipeline\models\marts\fct_movie_ratings.sql[0m
+('42S02', "[42S02] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'movie_analytics_db.staging.stg_ratings'. (208) (SQLMoreResults)")
+[0m12:27:12.002561 [debug] [Thread-1 (]: Traceback (most recent call last):
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\base.py", line 363, in safe_run
+    result = self.compile_and_execute(manifest, ctx)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\base.py", line 310, in compile_and_execute
+    result = self.run(ctx.node, manifest)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\base.py", line 410, in run
+    return self.execute(compiled_node, manifest)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\run.py", line 337, in execute
+    return self._execute_model(hook_ctx, context_config, model, context, materialization_macro)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\run.py", line 297, in _execute_model
+    result = MacroGenerator(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\clients\jinja.py", line 82, in __call__
+    return self.call_macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "<template>", line 82, in macro
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\clients\jinja.py", line 82, in __call__
+    return self.call_macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "<template>", line 52, in macro
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\adapters\base\impl.py", line 471, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\adapters\fabric\fabric_connection_manager.py", line 568, in execute
+    while cursor.nextset():
+          ^^^^^^^^^^^^^^^^
+pyodbc.ProgrammingError: ('42S02', "[42S02] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'movie_analytics_db.staging.stg_ratings'. (208) (SQLMoreResults)")
+
+[0m12:27:12.002561 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '07249900-4980-4591-a0c4-dca38ac2ca31', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F335537FE0>]}
+[0m12:27:12.002561 [error] [Thread-1 (]: 4 of 4 ERROR creating sql table model staging.fct_movie_ratings ................ [[31mERROR[0m in 0.11s]
+[0m12:27:12.002561 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:27:12.002561 [debug] [Thread-4 (]: Marking all children of 'model.movie_analytics_dbt_pipeline.fct_movie_ratings' to be skipped because of status 'error'.  Reason: ('42S02', "[42S02] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'movie_analytics_db.staging.stg_ratings'. (208) (SQLMoreResults)").
+[0m12:27:12.002561 [debug] [MainThread]: On master: COMMIT
+[0m12:27:12.012145 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m12:27:12.012145 [debug] [MainThread]: Connection 'create_movie_analytics_db_staging' was properly closed.
+[0m12:27:12.012145 [debug] [MainThread]: Connection 'list_movie_analytics_db_staging' was properly closed.
+[0m12:27:12.012145 [debug] [MainThread]: Connection 'model.movie_analytics_dbt_pipeline.fct_movie_ratings' was properly closed.
+[0m12:27:12.012145 [info ] [MainThread]: 
+[0m12:27:12.014156 [info ] [MainThread]: Finished running 1 table model, 3 view models in 0 hours 0 minutes and 1.38 seconds (1.38s).
+[0m12:27:12.014156 [debug] [MainThread]: Command end result
+[0m12:27:12.032293 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projects\movie-analytics-dbt-pipeline\target\manifest.json
+[0m12:27:12.034040 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projects\movie-analytics-dbt-pipeline\target\semantic_manifest.json
+[0m12:27:12.038052 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Projects\movie-analytics-dbt-pipeline\target\run_results.json
+[0m12:27:12.038052 [info ] [MainThread]: 
+[0m12:27:12.038052 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m12:27:12.038052 [info ] [MainThread]: 
+[0m12:27:12.038052 [error] [MainThread]: [31mFailure in model fct_movie_ratings (models\marts\fct_movie_ratings.sql)[0m
+[0m12:27:12.038052 [error] [MainThread]:   ('42S02', "[42S02] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'movie_analytics_db.staging.stg_ratings'. (208) (SQLMoreResults)")
+[0m12:27:12.038052 [info ] [MainThread]: 
+[0m12:27:12.038052 [info ] [MainThread]:   compiled code at target\compiled\movie_analytics_dbt_pipeline\models\marts\fct_movie_ratings.sql
+[0m12:27:12.038052 [info ] [MainThread]: 
+[0m12:27:12.038052 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=4
+[0m12:27:12.038052 [debug] [MainThread]: Command `dbt run` failed at 12:27:12.038052 after 2.91 seconds
+[0m12:27:12.038052 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F332697E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F33230C500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F33230CAA0>]}
+[0m12:27:12.038052 [debug] [MainThread]: Flushing usage events
+[0m12:27:13.699773 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:29:24.231441 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000177FE4A8F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017780BD7DA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017780BD5580>]}
+
+
+============================== 12:29:24.231441 | 3e170b85-2270-4ecd-b04c-bc12644e0bc6 ==============================
+[0m12:29:24.231441 [info ] [MainThread]: Running with dbt=1.11.9
+[0m12:29:24.231441 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --profiles-dir .dbt', 'use_experimental_parser': 'False', 'log_path': 'C:\\Projects\\movie-analytics-dbt-pipeline\\logs'}
+[0m12:29:24.453835 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000177816857C0>]}
+[0m12:29:24.485259 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000177833D8470>]}
+[0m12:29:24.485259 [info ] [MainThread]: Registered adapter: sqlserver=1.9.0
+[0m12:29:24.643265 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m12:29:24.724136 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m12:29:24.724136 [debug] [MainThread]: Partial parsing: updated file: movie_analytics_dbt_pipeline://models\staging\stg_ratings.sql
+[0m12:29:24.981647 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017783D63080>]}
+[0m12:29:25.020627 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projects\movie-analytics-dbt-pipeline\target\manifest.json
+[0m12:29:25.022636 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projects\movie-analytics-dbt-pipeline\target\semantic_manifest.json
+[0m12:29:25.029625 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017783E95190>]}
+[0m12:29:25.031633 [info ] [MainThread]: Found 5 models, 540 macros
+[0m12:29:25.031633 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017783EA6BD0>]}
+[0m12:29:25.033639 [info ] [MainThread]: 
+[0m12:29:25.033639 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m12:29:25.036281 [info ] [MainThread]: 
+[0m12:29:25.036281 [debug] [MainThread]: Acquiring new sqlserver connection 'master'
+[0m12:29:25.045577 [debug] [ThreadPool]: Acquiring new sqlserver connection 'list_movie_analytics_db'
+[0m12:29:25.051610 [debug] [ThreadPool]: dbt-sqlserver
+[0m12:29:25.051610 [debug] [ThreadPool]: Using sqlserver connection "list_movie_analytics_db"
+[0m12:29:25.051610 [debug] [ThreadPool]: On list_movie_analytics_db: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "connection_name": "list_movie_analytics_db"} */
+USE [movie_analytics_db];
+    select  name as [schema]
+    from sys.schemas with (nolock) 
+    OPTION (LABEL = 'dbt-sqlserver');
+
+  
+[0m12:29:25.051610 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:29:25.051610 [debug] [ThreadPool]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:29:25.152137 [debug] [ThreadPool]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:29:25.160707 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:29:25.162464 [debug] [ThreadPool]: On list_movie_analytics_db: Close
+[0m12:29:25.162464 [debug] [ThreadPool]: Acquiring new sqlserver connection 'list_movie_analytics_db_staging'
+[0m12:29:25.168546 [debug] [ThreadPool]: dbt-sqlserver
+[0m12:29:25.168546 [debug] [ThreadPool]: Using sqlserver connection "list_movie_analytics_db_staging"
+[0m12:29:25.168546 [debug] [ThreadPool]: On list_movie_analytics_db_staging: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "connection_name": "list_movie_analytics_db_staging"} */
+USE [movie_analytics_db];
+    with base as (
+      select
+        DB_NAME() as [database],
+        t.name as [name],
+        SCHEMA_NAME(t.schema_id) as [schema],
+        'table' as table_type
+      from sys.tables as t with (nolock)
+      union all
+      select
+        DB_NAME() as [database],
+        v.name as [name],
+        SCHEMA_NAME(v.schema_id) as [schema],
+        'view' as table_type
+      from sys.views as v with (nolock)
+    )
+    select * from base
+    where [schema] like 'staging'
+    
+    OPTION (LABEL = 'dbt-sqlserver');
+
+  
+[0m12:29:25.168546 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:29:25.168546 [debug] [ThreadPool]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:29:25.168546 [debug] [ThreadPool]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:29:25.241726 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:29:25.257663 [debug] [ThreadPool]: On list_movie_analytics_db_staging: ROLLBACK
+[0m12:29:25.259679 [debug] [ThreadPool]: On list_movie_analytics_db_staging: Close
+[0m12:29:25.259679 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000177836E67B0>]}
+[0m12:29:25.259679 [debug] [MainThread]: On master: COMMIT
+[0m12:29:25.259679 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:29:25.259679 [info ] [Thread-1 (]: 1 of 5 START sql view model staging.stg_links .................................. [RUN]
+[0m12:29:25.259679 [debug] [Thread-1 (]: Acquiring new sqlserver connection 'model.movie_analytics_dbt_pipeline.stg_links'
+[0m12:29:25.259679 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:29:25.273834 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:29:25.273834 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:29:25.297970 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:29:25.297970 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:29:25.297970 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."stg_links__dbt_tmp" as SELECT
+    movieId AS movie_id,
+    imdbId AS imdb_id,
+    tmdbId AS tmdb_id
+FROM raw.raw_links;
+    ')
+
+
+[0m12:29:25.297970 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m12:29:25.297970 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:29:25.299976 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:29:25.306134 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:25.306134 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:29:25.306134 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_links', 'stg_links__dbt_backup'
+[0m12:29:26.190616 [debug] [Thread-1 (]: SQL status: OK in 1.000 seconds
+[0m12:29:26.194940 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:29:26.194940 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_links__dbt_tmp', 'stg_links'
+[0m12:29:26.206500 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:26.224314 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: COMMIT
+[0m12:29:26.232345 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."stg_links__dbt_backup"
+[0m12:29:26.238119 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:29:26.238119 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:29:26.238119 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'stg_links__dbt_backup'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:29:26.285856 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:26.285856 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_links"
+[0m12:29:26.285856 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_links"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."stg_links__dbt_backup";');
+
+[0m12:29:26.301761 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:26.301761 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: ROLLBACK
+[0m12:29:26.301761 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_links: Close
+[0m12:29:26.301761 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000177FE5A1580>]}
+[0m12:29:26.301761 [info ] [Thread-1 (]: 1 of 5 OK created sql view model staging.stg_links ............................. [[32mOK[0m in 1.04s]
+[0m12:29:26.301761 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.stg_links
+[0m12:29:26.301761 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:29:26.301761 [info ] [Thread-1 (]: 2 of 5 START sql view model staging.stg_movies ................................. [RUN]
+[0m12:29:26.317541 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movie_analytics_dbt_pipeline.stg_links, now model.movie_analytics_dbt_pipeline.stg_movies)
+[0m12:29:26.317541 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:29:26.317541 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:29:26.319549 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:29:26.321558 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:29:26.323565 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:29:26.323565 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."stg_movies__dbt_tmp" as SELECT
+    movieId AS movie_id,
+    title,
+    genres
+FROM raw.raw_movies;
+    ')
+
+
+[0m12:29:26.323565 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:29:26.323565 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:29:26.323565 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:29:26.323565 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:26.323565 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:29:26.323565 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_movies', 'stg_movies__dbt_backup'
+[0m12:29:27.222471 [debug] [Thread-1 (]: SQL status: OK in 1.000 seconds
+[0m12:29:27.224484 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:29:27.224484 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_movies__dbt_tmp', 'stg_movies'
+[0m12:29:27.232532 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:27.234541 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: COMMIT
+[0m12:29:27.236549 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."stg_movies__dbt_backup"
+[0m12:29:27.236549 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:29:27.236549 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:29:27.236549 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'stg_movies__dbt_backup'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:29:27.295000 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:27.295000 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_movies"
+[0m12:29:27.295000 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_movies"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."stg_movies__dbt_backup";');
+
+[0m12:29:27.312849 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:27.312849 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: ROLLBACK
+[0m12:29:27.312849 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_movies: Close
+[0m12:29:27.312849 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017783EB8620>]}
+[0m12:29:27.312849 [info ] [Thread-1 (]: 2 of 5 OK created sql view model staging.stg_movies ............................ [[32mOK[0m in 1.00s]
+[0m12:29:27.312849 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.stg_movies
+[0m12:29:27.312849 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.stg_ratings
+[0m12:29:27.312849 [info ] [Thread-1 (]: 3 of 5 START sql view model staging.stg_ratings ................................ [RUN]
+[0m12:29:27.312849 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movie_analytics_dbt_pipeline.stg_movies, now model.movie_analytics_dbt_pipeline.stg_ratings)
+[0m12:29:27.312849 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.stg_ratings
+[0m12:29:27.312849 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.stg_ratings"
+[0m12:29:27.312849 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.stg_ratings
+[0m12:29:27.326601 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.stg_ratings"
+[0m12:29:27.326601 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_ratings"
+[0m12:29:27.326601 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_ratings"} */
+USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."stg_ratings__dbt_tmp" as SELECT
+    userId AS user_id,
+    movieId AS movie_id,
+    rating,
+    timestamp
+FROM raw.raw_ratings;
+    ')
+
+
+[0m12:29:27.326601 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:29:27.326601 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:29:27.326601 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:29:27.326601 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:27.326601 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_ratings"
+[0m12:29:27.326601 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_ratings"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_ratings__dbt_tmp', 'stg_ratings'
+[0m12:29:28.148760 [debug] [Thread-1 (]: SQL status: OK in 1.000 seconds
+[0m12:29:28.157526 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_ratings: COMMIT
+[0m12:29:28.161555 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."stg_ratings__dbt_backup"
+[0m12:29:28.163568 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:29:28.164578 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_ratings"
+[0m12:29:28.164578 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_ratings"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'stg_ratings__dbt_backup'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:29:28.196406 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.196406 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_ratings"
+[0m12:29:28.196406 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_ratings"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."stg_ratings__dbt_backup";');
+
+[0m12:29:28.212238 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.212238 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_ratings: ROLLBACK
+[0m12:29:28.212238 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_ratings: Close
+[0m12:29:28.212238 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017783EC3380>]}
+[0m12:29:28.212238 [info ] [Thread-1 (]: 3 of 5 OK created sql view model staging.stg_ratings ........................... [[32mOK[0m in 0.90s]
+[0m12:29:28.212238 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.stg_ratings
+[0m12:29:28.212238 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:29:28.212238 [info ] [Thread-1 (]: 4 of 5 START sql view model staging.stg_tags ................................... [RUN]
+[0m12:29:28.212238 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movie_analytics_dbt_pipeline.stg_ratings, now model.movie_analytics_dbt_pipeline.stg_tags)
+[0m12:29:28.212238 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:29:28.212238 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:29:28.212238 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:29:28.212238 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:29:28.212238 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:29:28.212238 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."stg_tags__dbt_tmp" as SELECT
+    userId AS user_id,
+    movieId AS movie_id,
+    tag,
+    timestamp
+FROM raw.raw_tags;
+    ')
+
+
+[0m12:29:28.212238 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:29:28.212238 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:29:28.212238 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:29:28.228089 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.228089 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:29:28.228089 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_tags', 'stg_tags__dbt_backup'
+[0m12:29:28.244065 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.244065 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:29:28.244065 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.stg_tags__dbt_tmp', 'stg_tags'
+[0m12:29:28.253682 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.253682 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: COMMIT
+[0m12:29:28.253682 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."stg_tags__dbt_backup"
+[0m12:29:28.253682 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:29:28.253682 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:29:28.253682 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'stg_tags__dbt_backup'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:29:28.307520 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.312027 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.stg_tags"
+[0m12:29:28.312027 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.stg_tags"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."stg_tags__dbt_backup";');
+
+[0m12:29:28.315780 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.317527 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: ROLLBACK
+[0m12:29:28.317527 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.stg_tags: Close
+[0m12:29:28.317527 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017783F643E0>]}
+[0m12:29:28.317527 [info ] [Thread-1 (]: 4 of 5 OK created sql view model staging.stg_tags .............................. [[32mOK[0m in 0.11s]
+[0m12:29:28.319531 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.stg_tags
+[0m12:29:28.319531 [debug] [Thread-1 (]: Began running node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:29:28.319531 [info ] [Thread-1 (]: 5 of 5 START sql table model staging.fct_movie_ratings ......................... [RUN]
+[0m12:29:28.319531 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movie_analytics_dbt_pipeline.stg_tags, now model.movie_analytics_dbt_pipeline.fct_movie_ratings)
+[0m12:29:28.319531 [debug] [Thread-1 (]: Began compiling node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:29:28.323296 [debug] [Thread-1 (]: Writing injected SQL for node "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:29:28.323296 [debug] [Thread-1 (]: Began executing node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:29:28.338809 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:29:28.340832 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw"
+[0m12:29:28.340832 [debug] [Thread-1 (]: dbt-sqlserver
+[0m12:29:28.340832 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:29:28.340832 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+
+        USE [movie_analytics_db];
+        select
+            sch.name as schema_name,
+            obj.name as view_name
+        from sys.sql_expression_dependencies refs
+        inner join sys.objects obj
+        on refs.referencing_id = obj.object_id
+        inner join sys.schemas sch
+        on obj.schema_id = sch.schema_id
+        where refs.referenced_database_name = 'movie_analytics_db'
+        and refs.referenced_schema_name = 'staging'
+        and refs.referenced_entity_name = 'fct_movie_ratings__dbt_tmp__dbt_tmp_vw'
+        and refs.referencing_class = 1
+        and obj.type = 'V'
+        
+    OPTION (LABEL = 'dbt-sqlserver');
+
+      
+[0m12:29:28.342834 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:29:28.342834 [debug] [Thread-1 (]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ASHISH\SQLEXPRESS;Database=movie_analytics_db;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m12:29:28.342834 [debug] [Thread-1 (]: fabric adapter: Connected to db: movie_analytics_db
+[0m12:29:28.386277 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.386277 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:29:28.386277 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+
+      
+      
+    
+    USE [movie_analytics_db];
+    EXEC('DROP view IF EXISTS "staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw";');
+
+[0m12:29:28.386277 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:28.402005 [debug] [Thread-1 (]: Writing runtime sql for node "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:29:28.402005 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:29:28.402005 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+
+  
+    USE [movie_analytics_db];
+    USE [movie_analytics_db];
+    
+    
+
+    
+
+    
+    USE [movie_analytics_db];
+    EXEC('
+        create view "staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw" as WITH ratings AS (
+    SELECT *
+    FROM "movie_analytics_db"."staging"."stg_ratings"
+),
+
+movies AS (
+    SELECT *
+    FROM "movie_analytics_db"."staging"."stg_movies"
+)
+
+SELECT
+    m.movie_id,
+    m.title,
+    m.genres,
+    COUNT(r.rating) AS total_ratings,
+    AVG(CAST(r.rating AS FLOAT)) AS avg_rating
+FROM movies m
+LEFT JOIN ratings r
+    ON m.movie_id = r.movie_id
+GROUP BY
+    m.movie_id,
+    m.title,
+    m.genres;
+    ')
+
+EXEC('
+            SELECT * INTO "movie_analytics_db"."staging"."fct_movie_ratings__dbt_tmp" FROM "movie_analytics_db"."staging"."fct_movie_ratings__dbt_tmp__dbt_tmp_vw" 
+    OPTION (LABEL = ''dbt-sqlserver'');
+
+        ')
+
+    
+    EXEC('DROP VIEW IF EXISTS staging.fct_movie_ratings__dbt_tmp__dbt_tmp_vw')
+
+
+
+    
+    use [movie_analytics_db];
+    if EXISTS (
+        SELECT *
+        FROM sys.indexes with (nolock)
+        WHERE name = 'staging_fct_movie_ratings__dbt_tmp_cci'
+        AND object_id=object_id('staging_fct_movie_ratings__dbt_tmp')
+    )
+    DROP index "staging"."fct_movie_ratings__dbt_tmp".staging_fct_movie_ratings__dbt_tmp_cci
+    CREATE CLUSTERED COLUMNSTORE INDEX staging_fct_movie_ratings__dbt_tmp_cci
+    ON "staging"."fct_movie_ratings__dbt_tmp"
+
+   
+
+
+  
+[0m12:29:29.606585 [debug] [Thread-1 (]: SQL status: OK in 1.000 seconds
+[0m12:29:29.622768 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:29:29.622768 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+USE [movie_analytics_db];
+      EXEC sp_rename 'staging.fct_movie_ratings__dbt_tmp', 'fct_movie_ratings'
+[0m12:29:30.411605 [debug] [Thread-1 (]: SQL status: OK in 1.000 seconds
+[0m12:29:30.415271 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: COMMIT
+[0m12:29:30.417273 [debug] [Thread-1 (]: Applying DROP to: "movie_analytics_db"."staging"."fct_movie_ratings__dbt_backup"
+[0m12:29:30.417273 [debug] [Thread-1 (]: Using sqlserver connection "model.movie_analytics_dbt_pipeline.fct_movie_ratings"
+[0m12:29:30.417273 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: /* {"app": "dbt", "dbt_version": "1.11.9", "profile_name": "movie_analytics_dbt_pipeline", "target_name": "dev", "node_id": "model.movie_analytics_dbt_pipeline.fct_movie_ratings"} */
+
+      
+    USE [movie_analytics_db];
+    EXEC('DROP table IF EXISTS "staging"."fct_movie_ratings__dbt_backup";');
+
+[0m12:29:30.419276 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:29:30.419276 [debug] [Thread-1 (]: On model.movie_analytics_dbt_pipeline.fct_movie_ratings: Close
+[0m12:29:30.419276 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3e170b85-2270-4ecd-b04c-bc12644e0bc6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017782B4DA90>]}
+[0m12:29:30.419276 [info ] [Thread-1 (]: 5 of 5 OK created sql table model staging.fct_movie_ratings .................... [[32mOK[0m in 2.10s]
+[0m12:29:30.421278 [debug] [Thread-1 (]: Finished running node model.movie_analytics_dbt_pipeline.fct_movie_ratings
+[0m12:29:30.421278 [debug] [MainThread]: On master: COMMIT
+[0m12:29:30.421278 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m12:29:30.423281 [debug] [MainThread]: Connection 'list_movie_analytics_db' was properly closed.
+[0m12:29:30.423281 [debug] [MainThread]: Connection 'list_movie_analytics_db_staging' was properly closed.
+[0m12:29:30.423281 [debug] [MainThread]: Connection 'model.movie_analytics_dbt_pipeline.fct_movie_ratings' was properly closed.
+[0m12:29:30.423281 [info ] [MainThread]: 
+[0m12:29:30.423281 [info ] [MainThread]: Finished running 1 table model, 4 view models in 0 hours 0 minutes and 5.39 seconds (5.39s).
+[0m12:29:30.423281 [debug] [MainThread]: Command end result
+[0m12:29:30.442458 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projects\movie-analytics-dbt-pipeline\target\manifest.json
+[0m12:29:30.442458 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projects\movie-analytics-dbt-pipeline\target\semantic_manifest.json
+[0m12:29:30.448215 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Projects\movie-analytics-dbt-pipeline\target\run_results.json
+[0m12:29:30.448215 [info ] [MainThread]: 
+[0m12:29:30.448215 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m12:29:30.448215 [info ] [MainThread]: 
+[0m12:29:30.450228 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=5
+[0m12:29:30.450228 [debug] [MainThread]: Command `dbt run` succeeded at 12:29:30.450228 after 6.33 seconds
+[0m12:29:30.450228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017781255100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017781256810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017780C2CA10>]}
+[0m12:29:30.450228 [debug] [MainThread]: Flushing usage events
+[0m12:29:32.549987 [debug] [MainThread]: An error was encountered while trying to flush usage events
